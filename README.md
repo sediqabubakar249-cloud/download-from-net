@@ -1,0 +1,1 @@
+A simple and modern web application that allows users to browse and download movies from a clean, user-friendly interface. Built with frontend technologies and designed to be fast, responsive, and easy to use.
