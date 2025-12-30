@@ -9,8 +9,8 @@ const options = {
 async function fetchTitles() {
 	try {
 		const response = await fetch(url, options);
-		const result = await response.text();
-		console.log(response);
+		const result = await response.text();gi
+		console.log(result);
 	}
 	catch (error) {
 		console.error(error);
