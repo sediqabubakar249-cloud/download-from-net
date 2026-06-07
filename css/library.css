@@ -1,3 +1,7 @@
+#main-text{
+    font-family:cursive;
+    margin-left: 50px;
+}
 body {
     margin: 0;
     padding: 0;
@@ -16,18 +20,19 @@ body {
     margin-top: -20px;
     margin-left: 40px;
     gap: 20px;
-
+    
     button {
-        border:1px solid black;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        border: 2px solid rosybrown;
     }
 }
 button {
     border-radius: 5px;
     outline: none;
     cursor: pointer;
-    padding: 10px;
-    background-color:rosybrown;
-    transition: background-color ease-in 0.25s;
+    padding: 6px;
+    background-color: rosybrown;
+    transition: background-color ease-in 0.5s;
     font-size: 0.95rem;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
@@ -40,12 +45,14 @@ background-color: transparent;
     border: none;
     border-radius: 20px;
     background: rosybrown;
-    color: white;
     width: 300px;
     transition: width 0.4s ease;
+
 }
 .search-input:focus {
     width: 400px;
+    outline: none;
+
 }
 .search-button {
     border: none;
@@ -64,9 +71,7 @@ background-color: transparent;
 
 @media screen and (max-width: 768px) {
     #main-text {
-        text-align: center;
-        margin: 0;
-
+        justify-content: center;
     }
     #button {
         width: 100vw;
@@ -78,6 +83,7 @@ background-color: transparent;
 
     .search-container {
         align-items: center;
+        justify-content: center;
         text-align: center;
         margin: 0;
     }
