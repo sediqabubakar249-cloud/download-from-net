@@ -127,7 +127,7 @@ async function init() {
     setupSearch();
   } catch (error) {
     console.error('Error loading movies:', error);
-    container.innerHTML = '<p>Failed to load movies. Please try again later.</p>';
+    container.innerHTML = '<p>Failed to load movies. Connect to the internet and try again.</p>';
   }
 }
 
